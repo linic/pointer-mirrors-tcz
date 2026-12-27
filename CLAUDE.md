@@ -5,7 +5,7 @@ SPDX-FileCopyrightText: 2026 linic <linic@hotmail.ca>
 
 # Notes for working on pointer-mirrors-tcz
 
-A package made with tcz-kit 0.2.3 (`kit/`, from
+A package made with tcz-kit (`kit/`, from
 https://gitlab.com/linichotmailca/tcz-kit): the kit's CLAUDE.md and
 docs/writing-a-package.md apply. What's particular to this one:
 
