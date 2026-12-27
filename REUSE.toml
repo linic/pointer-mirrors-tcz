@@ -1,0 +1,31 @@
+# SPDX-License-Identifier: GPL-2.0-or-later
+# SPDX-FileCopyrightText: 2026 linic <linic@hotmail.ca>
+#
+# Licence and copyright of the files that carry no header of their
+# own. "reuse lint" (make lint, through the kit's tcz-reuse-lint) reads
+# it. The submodule kit/ is its own project, checked in its own
+# repository.
+
+version = 1
+
+# Data with no comment syntax, or one that a tool reads as data: git's
+# lists, the .info template and the change log (both copied into the
+# extension's .info as they are).
+[[annotations]]
+path = [
+  ".gitignore",
+  ".gitmodules",
+  "info/**",
+]
+SPDX-FileCopyrightText = "2026 linic <linic@hotmail.ca>"
+SPDX-License-Identifier = "GPL-2.0-or-later"
+
+# Public keys: the mirror's, which the extension carries, and the one
+# that signs the releases (make publish).
+[[annotations]]
+path = [
+  "mirror.pub.pem",
+  "linic.asc",
+]
+SPDX-FileCopyrightText = "2026 linic <linic@hotmail.ca>"
+SPDX-License-Identifier = "GPL-2.0-or-later"
