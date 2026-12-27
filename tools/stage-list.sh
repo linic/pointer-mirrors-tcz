@@ -5,8 +5,8 @@
 ##################################################################
 # Lays out pointer-mirrors.tcz's files under ROOT: the mirrors
 # tcz-pointer-fetch trusts. "make stage" runs it with config.mk's
-# MIRROR_URLS and MIRROR_PUB; tcz-pointer-mirror's tests run it with
-# their own test key and fake hosts.
+# MIRROR_URLS and MIRROR_PUB. tcz-pointer-fetch reads these files, and
+# tcz-pointer-mirror's tests write a test copy of them the same way.
 #
 #   ROOT/usr/local/share/pointer-mirrors/list
 #   ROOT/usr/local/share/pointer-mirrors/mirror-HASH.pem
